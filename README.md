@@ -6,4 +6,4 @@ I’ve been a freelance software developer for 15+ years. My main interests are 
 
 I’m an active member of the [XMPP Standards Foundation (XSF)](https://xmpp.org/about/xmpp-standards-foundation/), serving as the chair of the council and as a member of the editor team.
 
-If you want to learn more about me checkout out my [Mastodon](https://gultsch.social/@daniel) 🦣 or my [website](https://gultsch.de) 🌐.
+If you want to learn more about me, check out my [Mastodon](https://gultsch.social/@daniel) 🦣 or my [website](https://gultsch.de) 🌐. The German speakers among you might be interested in my podcast [NET⫽SPLIT](https://netsplit.fm) 🎤 about the developers, culture and politics behind decentralised, federated communication networks.
